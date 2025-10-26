@@ -1,0 +1,11 @@
+dist/*
+!dist/README.md
+node_modules/
+.DS_Store
+.env
+.vscode/
+.idea/
+coverage/
+npm-debug.log*
+yarn-error.log*
+lerna-debug.log*
